@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.webp binary
+dist/*.html linguist-generated=true -diff
+vendor/three.min.js linguist-vendored=true -diff

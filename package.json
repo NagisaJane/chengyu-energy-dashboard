@@ -1,0 +1,10 @@
+{
+  "name": "chengyu-energy-dashboard",
+  "version": "1.1.0",
+  "private": true,
+  "description": "澄屿智慧能源园区 · 离线三维航拍与能源数据大屏",
+  "scripts": {
+    "test": "node verify.cjs",
+    "build": "node build.cjs"
+  }
+}

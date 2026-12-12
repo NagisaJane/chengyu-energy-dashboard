@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>澄屿 · 智慧能源园区</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<header><div class="brand"><svg viewBox="0 0 52 52" width="50" height="50" fill="none"><path d="M1 30 19 3h13L14 30z" fill="#49ecd2"/><path d="M51 22 33 49H20l18-27z" fill="#45b4ff"/><path d="M15 35 36 3l7 11-21 32Z" fill="#bffcf3"/></svg><div>澄屿智慧能源园区<small>CHENGYU ENERGY PARK</small></div></div><nav id="tabs"></nav>
+<div class="tools"><span class="status"><i></i>仿真演示</span><button id="info" title="数据说明" aria-label="数据说明"></button><button id="full" title="全屏 F" aria-label="全屏"></button></div></header>
+<div id="space">
+ <section id="center">
+  <div id="model"><div id="orbits"></div><canvas id="webgl"></canvas><canvas id="fx"></canvas><div id="pins"></div></div>
+  <div id="plot"></div>
+  <div id="metrics"></div>
+  <div id="modelTools"><button id="orbit"></button><button id="reset" aria-label="复位视角" title="复位视角"></button></div>
+ </section>
+ <aside id="left"></aside><aside id="right"></aside>
+</div>
+<footer>
+ <div class="clock"><small>模拟时刻</small><b id="stamp"></b></div>
+ <button id="play" aria-label="播放日内时间轴"></button>
+ <div id="timebar"><div id="ticks"></div><input type="range" min="0" max="95" value="54" aria-label="仿真日时刻" id="slider"><div id="times"></div></div>
+ <button id="tour" title="自动切换展示场景"></button>
+</footer>
+<dialog id="detail"><button class="x" aria-label="关闭详情"></button><div id="content"></div></dialog>
+<div id="tip"></div>
+</main><script src="vendor/three.min.js"></script><script src="data.js"></script><script src="campus.js"></script><script src="view.js"></script><script src="charts.js"></script><script src="app.js"></script></body></html>
